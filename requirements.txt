@@ -1,0 +1,14 @@
+# Kaggle's default image already provides most of these; pin only if reproducing locally.
+numpy
+scipy
+pandas
+scikit-learn
+torch
+mne
+matplotlib
+seaborn
+einops
+fooof
+huggingface_hub
+tqdm
+statsmodels

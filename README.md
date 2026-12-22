@@ -2,7 +2,7 @@
 
 Code for the paper **[PAPER TITLE]** by Fida Haque Shafi, Department of Electrical & Computer Engineering, Rajshahi University of Engineering & Technology (RUET), Bangladesh. Submitted to *Computers in Biology and Medicine*. Repository: https://github.com/FidaHaqueShafi/phycs-former-ad-eeg.
 
-The repository trains PhyCS-Former (a ~0.11M-parameter transformer with self-supervised pretraining and domain adaptation) and compares it with baselines, in within-dataset and cross-dataset AD vs. healthy-control classification.
+The repository trains PhyCS-Former (a ~0.23M-parameter transformer with self-supervised pretraining and domain adaptation) and compares it with baselines, in within-dataset and cross-dataset AD vs. healthy-control classification.
 
 ## Datasets (no EEG data is included)
 | Name | Source | Use |
